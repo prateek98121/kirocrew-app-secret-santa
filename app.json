@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "displayName": "Secret Santa",
   "description": "Run a Secret Santa where nobody, the organizer included, sees who drew whom. Add people with optional wishlists, set exclusions such as partners, and draw names. Each person gets a secret word, shown once, that reveals only their own match and that match's wishlist. An elf agent suggests gifts within the budget.",
-  "author": "prateekk",
+  "author": "prateek98121",
   "license": "Apache-2.0",
   "tags": [
     "secret-santa",
