@@ -1,0 +1,69 @@
+{
+  "name": "secret-santa",
+  "version": "0.1.0",
+  "displayName": "Secret Santa",
+  "description": "Run a Secret Santa where nobody, the organizer included, sees who drew whom. Add people with optional wishlists, set exclusions such as partners, and draw names. Each person gets a secret word, shown once, that reveals only their own match and that match's wishlist. An elf agent suggests gifts within the budget.",
+  "author": "prateekk",
+  "license": "Apache-2.0",
+  "tags": [
+    "secret-santa",
+    "gift-exchange",
+    "holidays",
+    "team",
+    "fun"
+  ],
+  "highlights": [
+    "Each person gets a secret word, shown once. Only that word reveals their match.",
+    "The page never lists who drew whom, not even to the organizer.",
+    "Exclusions keep partners or housemates from drawing each other, and the draw says plainly when exclusions make it impossible.",
+    "Wishlists are private to each person and their Santa, and can be edited with the secret word before or after the draw.",
+    "Issuing a new word for someone who forgot theirs is counted and shown to the group.",
+    "Five wrong words in a row lock that name for a minute.",
+    "The Secret Santa elf agent suggests gifts that fit the wishlist and budget."
+  ],
+  "iconPath": "assets/icon.png",
+  "agents": [
+    "agents/secret-santa-elf.json"
+  ],
+  "skills": [
+    "skills/secret-santa"
+  ],
+  "backend": {
+    "hooks": {
+      "routes": "backend.routes:register_routes"
+    }
+  },
+  "ui": {
+    "entry": "dist/index.mjs",
+    "pages": [
+      {
+        "route": "/apps/secret-santa",
+        "label": "Secret Santa",
+        "icon": "Gift"
+      }
+    ]
+  },
+  "permissions": {
+    "api": [
+      "/api/apps/secret-santa",
+      "/api/apps/secret-santa/*"
+    ],
+    "storage": true,
+    "network": false
+  },
+  "platform": {
+    "os": [
+      "macos",
+      "linux",
+      "windows"
+    ]
+  },
+  "useCases": [
+    "Run an office, family or friends gift exchange from one screen, passing it around so each person privately sees their own match."
+  ],
+  "configuration": [
+    "Enable the app, open Secret Santa in the sidebar, create a group and add people. Nothing else to set up."
+  ],
+  "minKiroCrewVersion": "0.14.0",
+  "heroImage": "assets/hero.svg"
+}
