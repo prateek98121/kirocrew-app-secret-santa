@@ -1,6 +1,6 @@
 {
   "name": "secret-santa",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "Secret Santa",
   "description": "Run a Secret Santa where nobody, the organizer included, sees who drew whom. Add people with optional wishlists, set exclusions such as partners, and draw names. Each person gets a secret word, shown once, that reveals only their own match and that match's wishlist. An elf agent suggests gifts within the budget.",
   "author": "prateek98121",
@@ -65,5 +65,5 @@
     "Enable the app, open Secret Santa in the sidebar, create a group and add people. Nothing else to set up."
   ],
   "minKiroCrewVersion": "0.14.0",
-  "heroImage": "assets/hero.svg"
+  "heroImage": "assets/hero.png"
 }
