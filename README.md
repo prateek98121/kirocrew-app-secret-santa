@@ -1,6 +1,6 @@
 # Secret Santa for Kiro Crew
 
-![Secret Santa](assets/hero.svg)
+![Secret Santa](assets/hero.png)
 
 Secret Santa is a [Kiro Crew](https://github.com/kirodotdev/KiroCrew) app that runs a gift exchange where nobody, the organizer included, sees who drew whom.
 
